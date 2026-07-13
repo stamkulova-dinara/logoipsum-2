@@ -1,0 +1,179 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+
+.container {
+	width: 1140px;
+	margin: 0 auto;
+}
+
+.header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 0;
+
+	a {
+		font-weight: 700;
+		font-size: 15px;
+		color: #696871;
+		text-decoration: none;
+		padding-bottom: 8px;
+		border-bottom: 2px solid #fdfdfd;
+	}
+	a:hover {
+		color: black;
+		border-bottom: 2px solid #5454d4;
+	}
+	button {
+		background-color: #ff7143;
+	}
+}
+
+nav {
+	display: flex;
+	gap: 50px;
+}
+
+.btn {
+	padding: 13px 35px;
+	border-radius: 10px;
+	border: none;
+	font-weight: 700;
+	font-size: 17px;
+	color: white;
+}
+
+.hero {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 60px 0;
+}
+
+.index {
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	padding: 40px 0;
+
+	h1 {
+		font-weight: 700;
+		font-size: 50px;
+		letter-spacing: -1.56px;
+	}
+
+	p {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 30px;
+		color: #696871;
+		margin: 15px 0;
+	}
+
+	a {
+		font-weight: 700;
+		font-size: 17px;
+		text-decoration: none;
+		color: #5454d4;
+	}
+}
+
+.plans-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	h1 {
+		font-weight: 700;
+		font-size: 60px;
+		line-height: 70px;
+		letter-spacing: -1.88px;
+	}
+}
+
+.plans-btn {
+	display: flex;
+	button {
+		font-weight: 700;
+		font-size: 16px;
+		width: 160px;
+		height: 55px;
+		border: none;
+	}
+}
+
+.btn-left {
+	background-color: #5454d4;
+	color: white;
+	border-radius: 10px 0 0 10px;
+}
+
+.btn-right {
+	background-color: #f7f7fb;
+	border-radius: 0 10px 10px 0;
+}
+
+.card {
+	width: 350px;
+	height: 440px;
+	background-color: #f8f8f8;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-around;
+	border-radius: 10px;
+	cursor: pointer;
+
+	h3 {
+		font-weight: 400;
+		font-size: 18px;
+		color: #696871;
+	}
+
+	h1 {
+		font-weight: 700;
+		font-size: 60px;
+	}
+
+	button {
+		width: 85%;
+		height: 60px;
+		font-weight: 700;
+		font-size: 17px;
+		color: #5454d4;
+		background-color: #ffffff;
+		border: 1px solid #eae9f2;
+		border-radius: 10px;
+	}
+
+	button:hover {
+		background-color: #9F3919;
+		color: white;
+		border: none;
+		transition: all 0.7s ease;
+	}
+
+	span {
+		font-size: 28px;
+	}
+}
+
+.plan-cards {
+	display: flex;
+	justify-content: space-between;
+	margin: 60px 0;
+}
+
+.card:hover {
+	background-color: #ff7143;
+	transform: scale(1.1);
+	transition: all 0.9s ease;
+
+	h3, h1 {
+		color: white;
+	}
+}
